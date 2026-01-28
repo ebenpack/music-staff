@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .canvas-wrapper {
+        position: relative;
+        width: 400px;
+        height: 220px;
+        background-color: transparent;
+      }
+      .canvas {
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas-wrapper">
+      <canvas class="canvas" id="note-canvas" width="400" height="220"></canvas>
+      <canvas
+        class="canvas"
+        id="staff-canvas"
+        width="150"
+        height="220"
+      ></canvas>
+    </div>
+    <div>
+      <select name="clef" id="clef">
+        <option value="treble">Treble</option>
+        <option value="alto">Alto</option>
+        <option value="bass">Bass</option>
+      </select>
+    </div>
+
+    <script src="./index.js"></script>
+    <script>
+      makeStaff({
+        staffCanvasId: "staff-canvas",
+        noteCanvasId: "note-canvas",
+        clef: "treble",
+      });
+    </script>
+  </body>
+</html>
